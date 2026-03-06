@@ -1,0 +1,1923 @@
+﻿
+:root {
+	--green: #01a54e;
+	--blue: #0494d7;
+	--orange: #e49732;
+	--black: #000;
+	--white: #fff;
+}
+
+html,
+body {
+	font-family: 'Roboto', sans-serif; /* ✅ textos */
+	text-rendering: optimizeLegibility !important;
+	-webkit-font-smoothing: antialiased !important;
+	color: #333;
+}
+
+/* ✅ Títulos en Montserrat */
+h1, h2, h3, h4, h5, h6,
+.section-title h2,
+.navbar-brand,
+.navbar-nav > li > a {
+	font-family: 'Montserrat', sans-serif;
+}
+
+/* ✅ Párrafos y textos generales */
+p,
+label,
+input,
+textarea,
+select,
+button {
+	font-family: 'Roboto', sans-serif;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+h2 {
+	line-height: 1.2;
+	margin: 0 0 20px 0;
+	font-size: 36px;
+	font-weight: 600; /* (opcional) Montserrat queda mejor con 600 */
+	color: #666;
+}
+
+h3 {
+	font-size: 16px;
+	font-weight: 600;
+}
+
+h4 {
+	color: #666;
+	font-size: 20px;
+	font-weight: 600;
+}
+
+h5 {
+	text-transform: uppercase;
+	font-weight: 700;
+	line-height: 20px;
+}
+
+p {
+	color: #888;
+	line-height: 24px;
+}
+
+a {
+	color: var(--green);
+}
+
+	a:hover,
+	a:focus {
+		text-decoration: none;
+		color: #222;
+	}
+
+hr {
+	height: 2px;
+	width: 60px;
+	background: var(--green);
+	border: 0;
+	margin: 15px auto 0 auto;
+}
+
+/* =========================
+   Section Title
+   ========================= */
+.section-title {
+	padding-bottom: 50px;
+}
+
+.section-title.text-center hr {
+	margin: 18px auto 0 auto;
+}
+
+.section-title h2 {
+	color: #000 !important;
+}
+
+/* =========================
+   Navigation (Navbar)
+   ========================= */
+#menu {
+	padding: 10px 0 !important;
+	transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease, background-color 0.25s ease;
+	opacity: 0;
+	visibility: hidden;
+	transform: translateY(-12px);
+}
+
+#menu.navbar-default {
+	background-color: rgba(248, 248, 248, 0);
+	border-color: rgba(231, 231, 231, 0);
+}
+
+#menu a.navbar-brand {
+	font-size: 22px;
+	color: #ddd;
+	font-weight: 700;
+}
+
+#menu.navbar-default .navbar-nav > li > a {
+	text-transform: uppercase;
+	color: #bbbbbb;
+	font-size: 12px;
+	letter-spacing: 1px;
+}
+
+#menu.navbar-default .navbar-nav > li > a:hover {
+	color: var(--green);
+}
+
+	/* Visible luego del hero */
+#menu.on {
+	opacity: 1;
+	visibility: visible;
+	transform: translateY(0);
+	background-color: #222222 !important;
+}
+
+/* Active */
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus {
+	color: var(--green) !important;
+	background-color: transparent;
+}
+
+.navbar-toggle {
+	border-radius: 0;
+}
+
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus {
+	background-color: var(--green);
+	border-color: var(--green);
+}
+
+	.navbar-default .navbar-toggle:hover > .icon-bar {
+		background-color: #fff;
+	}
+
+/* Brand: logo + texto */
+#menu .navbar-brand {
+	display: flex !important;
+	align-items: center !important;
+	gap: 10px;
+	padding: 0 15px !important;
+	height: 60px;
+	line-height: 60px;
+}
+
+#menu .navbar-brand .brand-logo {
+	width: 60px !important;
+	height: 60px !important;
+	object-fit: contain;
+	display: block;
+}
+
+/* =========================
+   Hero / Home
+   ========================= */
+header {
+	background: url(../img/gemini1.png) no-repeat bottom center;
+	background-size: cover;
+	background-color: gray;
+	color: #cfcfcf;
+	position: relative;
+}
+
+	/* Hero full screen */
+header#home {
+	height: 100vh !important;
+	min-height: 100vh !important;
+	background-position: center center !important;
+	background-repeat: no-repeat !important;
+	background-size: cover !important;
+	display: flex;
+	align-items: center;
+	position: relative;
+}
+
+header#home .intro-text {
+	padding: 0 !important;
+	width: 100%;
+}
+
+.intro-text {
+	position: relative;
+}
+
+.intro-text h1 {
+	font-size: 60px;
+	color: #eeeeee;
+	font-weight: 600;
+}
+
+header p {
+	color: rgba(255, 255, 255, 0.5);
+	font-size: 18px;
+	font-weight: 300;
+	margin-bottom: 60px;
+	padding: 0 4px;
+}
+
+.color {
+	color: var(--green);
+	font-weight: 700;
+}
+
+header .intro-text.hide-hero-text {
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+	transition: opacity 0.15s ease, visibility 0.15s ease;
+}
+
+/* Buttons */
+.btn-default {
+	color: var(--green);
+	font-family: 'Open Sans', sans-serif;
+	background-color: transparent;
+	border: 1px solid var(--green);
+	border-radius: 4px;
+	margin: 0 8px;
+	font-size: 18px;
+	transition: all 0.5s;
+}
+
+.btn-default:hover,
+.btn-default:focus,
+.btn-default:active {
+	background-color: var(--green);
+	border: 1px solid var(--green);
+	color: #eeeeee;
+}
+
+/* =========================
+   Secciones (layout normal)
+   ========================= */
+#about-section,
+#services-section,
+#works-section,
+#team-section,
+#contact-section {
+	min-height: auto;
+	display: block;
+	padding: 100px 0;
+	scroll-margin-top: 80px;
+}
+
+/* =========================
+   ABOUT (FINAL)
+   ========================= */
+#about-section {
+	position: relative;
+	overflow: hidden;
+	background: #f6f6f6;
+	padding: 60px 0 64px; /* top / sides / bottom -> evita línea blanca */
+}
+
+	/* Fondo caldén */
+#about-section::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background: url('/img/calden.png') no-repeat center;
+	opacity: 0.16; /* caldén visible (tu opción 2) */
+	pointer-events: none;
+	z-index: 0;
+}
+
+#about-section > .container {
+	position: relative;
+	z-index: 1;
+}
+
+	/* Título compacto */
+#about-section .section-title {
+	padding-bottom: 18px;
+}
+
+#about-section .section-title h2 {
+	font-size: 30px;
+}
+
+	/* Texto compacto */
+#about-section .about-lead {
+	max-width: 860px;
+	margin: 6px auto 0;
+	font-size: 18px;
+	line-height: 1.65;
+	color: #555;
+	text-align: center;
+}
+
+#about-section .hl {
+	color: #000;
+	font-weight: 600;
+}
+
+/* Banda verde (fuera del container en el HTML) */
+.about-band {
+	background: var(--green);
+	margin-top: 22px;
+	padding: 18px 0;
+}
+
+.about-band .value-item {
+	text-align: center;
+	padding: 10px 10px;
+}
+
+.about-band .value-item h4 {
+	color: #fff !important;
+	font-size: 18px;
+	margin: 0 0 6px;
+	font-weight: 700;
+}
+
+.about-band .value-item p {
+	color: rgba(255, 255, 255, 0.92) !important;
+	font-size: 14px;
+	line-height: 1.45;
+	margin: 0;
+}
+
+/* =========================
+   Services Section
+   ========================= */
+#services-section {
+	background: #fff;
+}
+
+.services-grid {
+	margin-top: 10px;
+}
+
+.service-card {
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	border-radius: 14px;
+	overflow: hidden;
+	background: #fff;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+	margin-bottom: 24px;
+	transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.service-card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 16px 34px rgba(0, 0, 0, 0.1);
+	border-color: rgba(1, 165, 78, 0.25);
+}
+
+.service-img {
+	width: 100%;
+	height: 190px;
+	object-fit: cover;
+	object-position: center;
+	display: block;
+}
+
+.service-body {
+	padding: 18px 18px 20px;
+	text-align: center;
+}
+
+.service-body h4 {
+	color: #000 !important;
+	margin: 4px 0 10px;
+	font-weight: 700;
+}
+
+.service-body p {
+	margin: 0;
+	color: #666;
+	line-height: 1.7;
+}
+
+/* =========================
+   Works / Portfolio Section
+   ========================= */
+#works-section {
+	background-color: #f6f6f6;
+}
+
+.portfolio-item {
+	margin-bottom: 30px;
+}
+
+.portfolio-item .hover-bg {
+	height: 200px;
+	overflow: hidden;
+	position: relative;
+}
+
+.hover-bg .hover-text {
+	position: absolute;
+	text-align: center;
+	margin: 0 auto;
+	color: #fff;
+	background: rgba(0, 0, 0, 0.66);
+	padding-top: 25%;
+	height: 100%;
+	width: 100%;
+	opacity: 0;
+	transition: all 0.5s;
+}
+
+.hover-bg .hover-text > h4 {
+	opacity: 0;
+	transform: translateY(100%);
+	transition: all 0.3s;
+	color: #f6f6f6;
+}
+
+.hover-bg:hover .hover-text > h4 {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.hover-bg .hover-text > i {
+	opacity: 0;
+	transform: translateY(0);
+	transition: all 0.3s;
+}
+
+.hover-bg:hover .hover-text > i {
+	opacity: 1;
+	transform: translateY(100%);
+}
+
+.hover-bg:hover .hover-text {
+	opacity: 1;
+}
+
+/* =========================
+   Team Section
+   ========================= */
+#team-section {
+	background: #fff;
+}
+
+img.team-img {
+	width: 160px;
+	height: 160px;
+	border: 0;
+	transition: all 0.5s;
+	margin: 0;
+}
+
+#team-section .thumbnail {
+	background: transparent;
+	border: 0;
+}
+
+#team-section .thumbnail .caption {
+	padding: 0;
+}
+
+/* =========================
+   Contact Section
+   ========================= */
+#contact-section {
+	background-color: #f6f6f6;
+}
+
+#contact-section form {
+	padding: 30px 0;
+}
+
+#contact-section i.fa {
+	color: var(--green);
+	margin-right: 20px;
+}
+
+label {
+	font-size: 12px;
+	font-weight: 400;
+	font-family: 'Open Sans', sans-serif;
+	float: left;
+}
+
+#contact-section .form-control {
+	display: block;
+	width: 100%;
+	padding: 6px 12px;
+	font-size: 14px;
+	line-height: 1.42857143;
+	color: #555;
+	background-color: #fff;
+	border: 1px solid #ccc;
+	border-radius: 2px;
+	box-shadow: none;
+	transition: none;
+}
+
+#contact-section .form-control:focus {
+	border-color: inherit;
+	outline: 0;
+	box-shadow: none;
+}
+
+#contact-section .btn {
+	background: transparent;
+	border: 1px solid var(--green);
+	border-radius: 4px;
+	padding: 10px 20px;
+	margin-top: 20px;
+	color: var(--green);
+	font-size: 16px;
+}
+
+#contact-section .btn:hover,
+#contact-section .btn:focus {
+	background: var(--green);
+	color: #fff;
+}
+
+/* =========================
+   Social / Footer
+   ========================= */
+#social-section {
+	padding: 30px 0;
+	background-color: #fff;
+}
+
+#social-section .social ul li {
+	display: inline-block;
+	margin: 0 20px;
+}
+
+#social-section .social i.fa {
+	font-size: 24px;
+	padding: 4px 5px;
+	color: var(--green);
+	transition: all 0.5s;
+}
+
+#social-section .social i.fa:hover {
+	color: #666;
+}
+
+#footer {
+	background-color: #222222;
+	color: #777;
+	padding: 15px 0 10px 0;
+}
+
+	#footer p {
+		font-size: 13px;
+		margin-top: 10px;
+	}
+
+	#footer a {
+		color: #aaa;
+	}
+
+#footer a:hover,
+#footer a:focus {
+	color: var(--green);
+}
+
+/* =========================
+   Flechas (Hero + Secciones)
+   ========================= */
+.scroll-down {
+	position: absolute;
+	left: 50%;
+	bottom: 26px;
+	transform: translateX(-50%);
+	width: 54px;
+	height: 54px;
+	border-radius: 999px;
+	display: grid;
+	place-items: center;
+	background: rgba(255, 255, 255, 0.10);
+	backdrop-filter: blur(4px);
+	border: 1px solid rgba(255, 255, 255, 0.25);
+	text-decoration: none !important;
+	z-index: 5;
+}
+
+.scroll-down svg {
+	width: 30px;
+	height: 30px;
+	fill: white;
+	filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.85)) drop-shadow(0 0 18px rgba(255, 255, 255, 0.55));
+}
+
+.scroll-down:hover {
+	transform: translateX(-50%) translateY(-2px);
+	border-color: rgba(255, 255, 255, 0.45);
+}
+
+/* Secciones con flecha */
+#about-section,
+#services-section {
+	position: relative;
+}
+
+	/* Por defecto, la flecha en secciones NO va absoluta (About la queremos abajo de la banda) */
+#about-section .section-scroll {
+	position: static !important;
+	display: grid !important;
+	margin: 18px auto 0 !important;
+	transform: none !important;
+}
+
+	/* Servicios: flecha flotante (abajo dentro de la sección) */
+#services-section .section-scroll {
+	position: absolute;
+	left: 50%;
+	bottom: 15px;
+	transform: translateX(-50%);
+}
+
+	/* Solo en Servicios: círculo blanco + flecha verde */
+#services-section .section-scroll {
+	background: rgba(255, 255, 255, 0.92) !important;
+	border: 2px solid rgba(1, 165, 78, 0.35) !important;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12) !important;
+}
+
+#services-section .section-scroll svg {
+	fill: var(--green) !important;
+	filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.85)) drop-shadow(0 0 18px rgba(255, 255, 255, 0.55));
+}
+
+/* =========================
+   Responsive
+   ========================= */
+@media (max-width: 991px) {
+	#about-section .about-lead {
+		padding: 0 12px;
+	}
+}
+
+@media (max-width: 603px) {
+	#menu.navbar-default {
+		background-color: rgba(0, 0, 0, 0.7);
+	}
+
+	label {
+		float: none !important;
+	}
+
+	.hover-bg .hover-text {
+		padding: 15% 10%;
+	}
+}
+
+/* ===== Ajustes About: bajar banda y flecha + flecha verde ===== */
+/* 1) Bajar la banda (más separación desde el texto) */
+#about-section .about-band {
+	margin-top: 54px !important; /* antes 22px */
+}
+
+/* 2) Bajar un poco el botón (más espacio desde la banda) */
+#about-section .section-scroll {
+	margin-top: 26px !important; /* antes 18px */
+	margin-bottom: 0 !important;
+}
+
+	/* 3) Que el ícono del botón del About sea VERDE (y no lo pise el blanco) */
+#about-section .section-scroll svg {
+	fill: var(--green) !important;
+	filter: none !important;
+}
+
+/* (opcional) que el círculo sea más visible en fondo claro */
+#about-section .section-scroll {
+	background: rgba(255, 255, 255, 0.80) !important;
+	border: 1px solid rgba(0, 0, 0, 0.08) !important;
+	box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* ===== Hover animado para el botón del ABOUT (como los demás) ===== */
+#about-section .section-scroll {
+	transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+	will-change: transform;
+}
+
+#about-section .section-scroll:hover {
+	transform: translateY(-2px) !important; /* “saltito” */
+	border-color: rgba(1, 165, 78, 0.35) !important;
+	box-shadow: 0 16px 28px rgba(0, 0, 0, 0.14) !important;
+}
+
+		/* Opcional: feedback al icono */
+#about-section .section-scroll:hover svg {
+	transform: translateY(1px);
+	transition: transform 0.18s ease;
+}
+
+/* =========================
+   SERVICES (mejor layout)
+   ========================= */
+/* Un poco menos de aire arriba */
+#services-section {
+	padding: 80px 0 90px;
+}
+
+#services-section .section-title {
+	padding-bottom: 26px;
+}
+
+	/* Grid más prolijo (evita “saltos”) */
+#services-section .services-grid {
+	margin-top: 10px;
+}
+
+	/* Cards: misma altura y mejor distribución */
+#services-section .service-card {
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+	/* Imagen: un toque menos alta para que entren mejor en notebook */
+#services-section .service-img {
+	height: 180px; /* antes 190 */
+}
+
+	/* Cuerpo: ocupa el resto y centra contenido */
+#services-section .service-body {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 18px 18px 22px;
+}
+
+		/* Título y texto con mejor ritmo */
+#services-section .service-body h4 {
+	font-size: 20px;
+	margin: 6px 0 10px;
+}
+
+#services-section .service-body p {
+	font-size: 14px;
+	line-height: 1.55;
+	margin: 0;
+}
+
+	/* Espaciado entre columnas más consistente */
+#services-section .services-grid > [class*='col-'] {
+	margin-bottom: 22px;
+}
+
+/* Responsive: en pantallas chicas achicamos imagen y paddings */
+@media (max-width: 991px) {
+	#services-section .service-img {
+		height: 170px;
+	}
+}
+
+@media (max-width: 767px) {
+	#services-section {
+		padding: 70px 0 80px;
+	}
+
+	#services-section .service-img {
+		height: 160px;
+	}
+
+	#services-section .service-body {
+		padding: 16px 16px 18px;
+	}
+}
+
+/* =========================
+   SERVICES: modo "1 pantalla" en desktop
+   ========================= */
+@media (min-width: 992px) {
+	/* Menos aire general */
+	#services-section {
+		padding: 55px 0 35px !important;
+	}
+
+		/* Título más compacto */
+	#services-section .section-title {
+		padding-bottom: 18px !important;
+	}
+
+	#services-section .section-title h2 {
+		font-size: 44px !important; /* bajá a 40px si querés más compacto */
+		margin-bottom: 12px !important;
+	}
+
+	#services-section .section-title hr {
+		margin-top: 10px !important;
+	}
+
+		/* Menos espacio entre cards */
+	#services-section .services-grid > [class*='col-'] {
+		margin-bottom: 16px !important;
+	}
+
+		/* Card compacta */
+	#services-section .service-img {
+		height: 130px !important; /* clave para que entren 2 filas */
+	}
+
+	#services-section .service-body {
+		padding: 14px 16px 16px !important;
+	}
+
+	#services-section .service-body h4 {
+		font-size: 18px !important;
+		margin: 6px 0 8px !important;
+	}
+	#services-section .service-body p {
+		font-size: 13px !important;
+		line-height: 1.45 !important;
+	}
+}
+
+/* ===== Servicios: título igual a About y más arriba ===== */
+#services-section {
+	padding-top: 45px !important; /* sube toda la sección */
+}
+
+#services-section .section-title {
+	padding-bottom: 18px !important; /* menos espacio debajo del título */
+}
+
+#services-section .section-title h2 {
+	font-size: 30px !important; /* igual que About */
+	margin-bottom: 12px !important;
+}
+
+#services-section .section-title hr {
+	margin-top: 10px !important; /* sube el hr */
+}
+
+	/* ===== Botón Servicios igual a About ===== */
+#services-section .section-scroll {
+	background: rgba(255, 255, 255, 0.80) !important;
+	border: 1px solid rgba(0, 0, 0, 0.08) !important;
+	box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12) !important;
+	position: static !important;
+	display: grid !important;
+	margin: 18px auto 0 !important;
+	transform: none !important;
+	width: 54px;
+	height: 54px;
+	border-radius: 999px;
+	place-items: center;
+}
+
+#services-section .section-scroll svg {
+	fill: var(--green) !important;
+	filter: none !important;
+}
+
+#services-section .section-scroll {
+	transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+	will-change: transform;
+}
+
+#services-section .section-scroll:hover {
+	transform: translateY(-2px) !important;
+	border-color: rgba(1, 165, 78, 0.35) !important;
+	box-shadow: 0 16px 28px rgba(0, 0, 0, 0.14) !important;
+}
+
+#services-section .section-scroll:hover svg {
+	transform: translateY(1px);
+	transition: transform 0.18s ease;
+}
+
+/* Servicios: menos espacio blanco al final */
+#services-section {
+	padding-bottom: 50px !important; /* probá 40–70 */
+}
+
+	/* Flecha: más cerca del final */
+#services-section .section-scroll {
+	margin-top: 25px !important; /* antes 18 */
+}
+
+/* =========================
+   Works / Imágenes: fixes
+   ========================= */
+#works-section {
+	position: relative;
+}
+
+#works-section .section-scroll {
+	position: static !important;
+	display: grid !important;
+	margin: 18px auto 0 !important;
+	transform: none !important;
+	background: rgba(255, 255, 255, 0.80) !important;
+	border: 1px solid rgba(0, 0, 0, 0.08) !important;
+	box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12) !important;
+}
+
+#works-section .section-scroll svg {
+	fill: var(--green) !important;
+	filter: none !important;
+}
+
+.works-carousel {
+	max-width: 980px;
+	margin: 0 auto;
+}
+
+.works-carousel .item img {
+	width: 100%;
+	height: 420px; /* ajustable */
+	object-fit: cover;
+	border-radius: 14px;
+}
+
+@media (max-width: 767px) {
+	.works-carousel .item img {
+		height: 260px;
+	}
+}
+
+#works-section .works-control {
+	background-image: none !important;
+	opacity: 1 !important;
+	text-shadow: none !important;
+}
+
+/* =========================
+   Works: controles carrusel centrados PERFECTOS
+   ========================= */
+#works-section .carousel-control.works-control {
+	width: 72px;
+	background-image: none !important;
+	opacity: 1 !important;
+	text-shadow: none !important;
+	position: absolute;
+}
+
+#works-section .carousel-control.works-control::before {
+	content: '';
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 46px;
+	height: 46px;
+	border-radius: 999px;
+	background: transparent;
+	border: 2px solid rgba(255, 255, 255, 0.85);
+	box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+}
+
+#works-section .works-arrow {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 12px;
+	height: 12px;
+	transform: translate(-50%, -50%) rotate(45deg);
+}
+
+#works-section .works-arrow-left {
+	border-left: 2px solid var(--green);
+	border-bottom: 2px solid var(--green);
+}
+
+#works-section .works-arrow-right {
+	border-right: 2px solid var(--green);
+	border-top: 2px solid var(--green);
+}
+
+#works-section .carousel-control.works-control:hover::before {
+	transform: translate(-50%, -50%) translateY(-2px);
+	border-color: rgba(1, 165, 78, 0.7);
+	box-shadow: 0 16px 28px rgba(0, 0, 0, 0.22);
+}
+
+#works-section .carousel-indicators {
+	display: none;
+}
+
+/* =========================
+   WORKS: flecha centrada en el gris (estable)
+   ========================= */
+#works-section {
+	background: #f6f6f6;
+	padding-top: 55px !important;
+	padding-bottom: 0 !important; /* el gris lo maneja works-next */
+}
+
+#works-section .works-carousel {
+	max-width: 980px;
+	margin: 0 auto;
+}
+
+#works-section .works-carousel .item img {
+	width: 100%;
+	height: 520px;
+	object-fit: cover;
+	border-radius: 14px;
+}
+
+@media (max-width: 767px) {
+	#works-section .works-carousel .item img {
+		height: 320px;
+	}
+}
+
+#works-section .works-next {
+	height: 150px; /* ← este ES el “gris” */
+	display: flex;
+	align-items: center; /* centro vertical */
+	justify-content: center; /* centro horizontal */
+}
+
+#works-section .works-next .section-scroll {
+	position: static !important; /* clave: NO absolute */
+	margin: 0 !important;
+	transform: none !important;
+	background: rgba(255, 255, 255, 0.80) !important;
+	border: 1px solid rgba(0, 0, 0, 0.08) !important;
+	box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12) !important;
+}
+
+#works-section .works-next .section-scroll svg {
+	fill: var(--green) !important;
+	filter: none !important;
+}
+
+/* =========================
+   TEAM (cards)
+   ========================= */
+
+#team-section {
+	background: #fff;
+	padding-top: 55px !important; /* para que quede similar a Imágenes */
+	padding-bottom: 90px !important;
+}
+
+#team-section .section-title {
+	padding-bottom: 18px !important;
+}
+
+#team-section .section-title h2 {
+	font-size: 30px !important; /* igual que About/Servicios */
+	margin-bottom: 12px !important;
+}
+
+#team-section .section-title hr {
+	margin-top: 10px !important;
+}
+
+.team-grid {
+	margin-top: 10px;
+}
+
+/* Card */
+.team-card {
+	background: #fff;
+	border: 1px solid rgba(0,0,0,.08);
+	border-radius: 14px;
+	padding: 18px 16px 20px;
+	text-align: center;
+	box-shadow: 0 10px 25px rgba(0,0,0,.06);
+	transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+	height: 100%;
+}
+
+.team-card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 16px 34px rgba(0,0,0,.10);
+	border-color: rgba(1,165,78,.25);
+}
+
+/* Foto */
+.team-photo {
+	width: 110px;
+	height: 110px;
+	border-radius: 999px; /* redonda */
+	object-fit: cover;
+	object-position: center;
+	display: block;
+	margin: 4px auto 12px;
+	border: 2px solid rgba(1,165,78,.15);
+}
+
+/* Textos */
+.team-name {
+	margin: 6px 0 4px;
+	font-weight: 700;
+	color: #000 !important;
+	font-size: 18px;
+}
+
+.team-role {
+	margin: 0 0 10px;
+	color: var(--green);
+	font-weight: 700;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: .6px;
+}
+
+.team-desc {
+	margin: 0;
+	color: #666;
+	font-size: 13px;
+	line-height: 1.55;
+}
+
+/* Separación en mobile */
+#team-section .team-grid > [class*="col-"] {
+	margin-bottom: 18px;
+}
+
+/* ===== Sección Equipo: menos blanco ===== */
+#team-section {
+	background: #f6f6f6; /* mismo tono suave que usaste en About/Works */
+	padding: 80px 0 90px; /* un poco menos de aire */
+}
+
+	/* título más compacto */
+#team-section .section-title {
+	padding-bottom: 26px;
+}
+
+	/* ===== Cards Equipo: mejor contraste ===== */
+#team-section .thumbnail {
+	background: #fff;
+	border: 1px solid rgba(0,0,0,.06);
+	border-radius: 16px;
+	box-shadow: 0 10px 24px rgba(0,0,0,.06);
+	padding: 18px 14px 16px;
+	transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+#team-section .thumbnail:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 16px 34px rgba(0,0,0,.10);
+	border-color: rgba(1,165,78,.20);
+}
+
+	/* avatar */
+#team-section img.team-img {
+	width: 120px;
+	height: 120px;
+	border-radius: 999px;
+	border: 3px solid rgba(1,165,78,.25);
+	object-fit: cover;
+	background: #fff;
+	margin-bottom: 10px;
+}
+
+	/* nombre y rol */
+#team-section .thumbnail .caption h4 {
+	margin: 8px 0 4px;
+	font-weight: 800;
+	color: #000;
+}
+
+#team-section .thumbnail .caption p {
+	margin: 0;
+	color: var(--green);
+	letter-spacing: .6px;
+	font-weight: 700;
+	text-transform: uppercase;
+	font-size: 12px;
+}
+
+#team-section {
+	min-height: auto !important;
+}
+
+#contact-section {
+	min-height: auto !important;
+}
+
+#team-section {
+	position: relative;
+	overflow: hidden;
+}
+
+#team-section::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: radial-gradient(circle at 20% 10%, rgba(1,165,78,.10), transparent 45%), radial-gradient(circle at 80% 30%, rgba(4,148,215,.08), transparent 50%);
+	pointer-events: none;
+	z-index: 0;
+}
+
+#team-section > .container {
+	position: relative;
+	z-index: 1;
+}
+
+/* =========================
+   CONTACTO (estética landing)
+   ========================= */
+
+#contact-section {
+	background: #f6f6f6;
+	padding: 85px 0 95px;
+	scroll-margin-top: 85px; /* navbar fixed */
+}
+
+	/* Card contenedora del form */
+#contact-section .contact-card {
+	background: #fff;
+	border: 1px solid rgba(0,0,0,.06);
+	border-radius: 16px;
+	padding: 22px 22px 20px;
+	box-shadow: 0 12px 30px rgba(0,0,0,.06);
+	margin-top: 8px;
+}
+
+	/* Espaciado entre campos */
+#contact-section .form-group {
+	margin-bottom: 16px;
+}
+
+	/* Inputs */
+#contact-section .form-control {
+	height: 48px;
+	border-radius: 12px;
+	border: 1px solid rgba(0,0,0,.08);
+	padding: 10px 14px;
+	box-shadow: 0 6px 16px rgba(0,0,0,.04);
+	transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+#contact-section textarea.form-control {
+	height: auto;
+	min-height: 140px;
+	resize: vertical;
+}
+
+	/* Focus */
+#contact-section .form-control:focus {
+	border-color: rgba(1,165,78,.55);
+	box-shadow: 0 0 0 3px rgba(1,165,78,.12);
+	outline: none;
+}
+
+	/* Botón */
+#contact-section .btn-contact {
+	background: var(--green);
+	color: #fff;
+	border: none;
+	border-radius: 999px;
+	padding: 12px 28px;
+	font-weight: 700;
+	letter-spacing: .2px;
+	transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+
+#contact-section .btn-contact:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 14px 28px rgba(0,0,0,.16);
+}
+
+	/* Info debajo */
+#contact-section .contact-info {
+	margin-top: 18px;
+}
+
+#contact-section .info-item {
+	background: transparent;
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+	padding: 10px 2px;
+	color: #444;
+}
+
+#contact-section .info-item i {
+	color: var(--green);
+	font-size: 18px;
+	margin-top: 3px;
+}
+
+#contact-section .info-item strong {
+	display: block;
+	color: #000;
+	margin-bottom: 2px;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+	#contact-section {
+		padding: 75px 0 85px;
+	}
+
+		#contact-section .contact-card {
+			padding: 18px 16px 16px;
+		}
+}
+
+/* ===== Flecha TEAM (forzada visible) ===== */
+#team-section {
+	position: relative !important;
+	overflow: visible !important;
+	padding-bottom: 95px !important; /* espacio para la flecha */
+}
+
+#team-section .team-scroll {
+	position: absolute !important;
+	left: 50% !important;
+	bottom: 24px !important;
+	transform: translateX(-50%) !important;
+	z-index: 9999 !important;
+	opacity: 1 !important;
+	visibility: visible !important;
+	width: 54px;
+	height: 54px;
+	border-radius: 999px;
+	display: grid;
+	place-items: center;
+	background: rgba(255,255,255,.85) !important;
+	border: 1px solid rgba(0,0,0,.10) !important;
+	box-shadow: 0 14px 28px rgba(0,0,0,.14) !important;
+	transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+	will-change: transform;
+}
+
+#team-section .team-scroll svg {
+	width: 30px;
+	height: 30px;
+	fill: var(--green) !important;
+	filter: none !important;
+}
+
+#team-section .team-scroll:hover {
+	transform: translateX(-50%) translateY(-2px) !important;
+	border-color: rgba(1,165,78,.35) !important;
+	box-shadow: 0 18px 34px rgba(0,0,0,.18) !important;
+}
+
+#menu {
+	z-index: 99999 !important;
+}
+
+#team-section .team-scroll {
+	z-index: 10 !important;
+}
+
+/* ===== CONTACTO: form + mapa en 2 columnas ===== */
+
+#contact-section {
+	background: #f6f6f6;
+	padding: 85px 0 95px;
+	scroll-margin-top: 90px;
+}
+
+.contact-row {
+	margin-top: 10px;
+}
+
+/* Cards */
+#contact-section .contact-card,
+#contact-section .map-card {
+	background: #fff;
+	border: 1px solid rgba(0,0,0,.06);
+	border-radius: 16px;
+	padding: 22px;
+	box-shadow: 0 12px 30px rgba(0,0,0,.06);
+}
+
+/* Inputs */
+#contact-section .form-group {
+	margin-bottom: 16px;
+}
+
+#contact-section .form-control {
+	height: 48px;
+	border-radius: 12px;
+	border: 1px solid rgba(0,0,0,.08);
+	padding: 10px 14px;
+	box-shadow: 0 6px 16px rgba(0,0,0,.04);
+	transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+#contact-section textarea.form-control {
+	height: auto;
+	min-height: 170px;
+	resize: vertical;
+}
+
+#contact-section .form-control:focus {
+	border-color: rgba(1,165,78,.55);
+	box-shadow: 0 0 0 3px rgba(1,165,78,.12);
+	outline: none;
+}
+
+/* Botón */
+#contact-section .btn-contact {
+	background: var(--green);
+	color: #fff;
+	border: none;
+	border-radius: 999px;
+	padding: 12px 28px;
+	font-weight: 700;
+	transition: transform .18s ease, box-shadow .18s ease;
+}
+
+#contact-section .btn-contact:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 14px 28px rgba(0,0,0,.16);
+}
+
+/* Info */
+#contact-section .contact-info {
+	margin-top: 18px;
+	display: grid;
+	gap: 10px;
+}
+
+#contact-section .info-item {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+	color: #444;
+}
+
+#contact-section .info-item i {
+	color: var(--green);
+	font-size: 18px;
+	margin-top: 3px;
+}
+
+/* Map header */
+#contact-section .map-header {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+	margin-bottom: 12px;
+	color: #444;
+}
+
+#contact-section .map-header i {
+	color: var(--green);
+	font-size: 18px;
+	margin-top: 3px;
+}
+
+/* Map iframe responsive */
+#contact-section .map-embed {
+	border-radius: 14px;
+	overflow: hidden;
+	border: 1px solid rgba(0,0,0,.06);
+	box-shadow: 0 10px 24px rgba(0,0,0,.06);
+	height: 360px; /* ajustable */
+}
+
+#contact-section .map-embed iframe {
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+	#contact-section .map-card {
+		margin-top: 18px;
+	}
+
+	#contact-section .map-embed {
+		height: 320px;
+	}
+}
+
+/* Igualar altura visual de Form y Mapa */
+#contact-section .contact-card--equal {
+	min-height: 450px; /* ajustá si querés más/menos */
+}
+
+/* Map: que use bien el alto */
+#contact-section .map-embed {
+	height: 360px;
+}
+
+/* Espacio entre columnas y fila info */
+#contact-section .contact-row {
+	margin-top: 10px;
+}
+
+#contact-section .contact-info-row {
+	margin-top: 18px;
+}
+
+/* Info cards (Email / Tel) */
+#contact-section .info-card {
+	background: #fff;
+	border: 1px solid rgba(0,0,0,.06);
+	border-radius: 16px;
+	padding: 18px 18px;
+	box-shadow: 0 12px 30px rgba(0,0,0,.06);
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+}
+
+#contact-section .info-card i {
+	color: var(--green);
+	font-size: 18px;
+	margin-top: 4px;
+}
+
+#contact-section .info-title {
+	font-weight: 700;
+	color: #111;
+	margin-bottom: 2px;
+}
+
+#contact-section .info-value {
+	color: #555;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+	#contact-section .contact-card--equal {
+		min-height: auto;
+	}
+
+	#contact-section .map-embed {
+		height: 320px;
+	}
+
+	#contact-section .info-card {
+		margin-top: 12px;
+	}
+}
+
+
+/* =========================
+   CONTACTO (Form + Map + info)
+   ========================= */
+#contact-section {
+	background: #f6f6f6;
+	padding: 90px 0;
+}
+
+	/* fila superior */
+#contact-section .contact-split {
+	margin-top: 10px;
+}
+
+	/* Card grande (form/map) */
+#contact-section .contact-card {
+	background: #fff;
+	border-radius: 18px;
+	padding: 26px;
+	box-shadow: 0 12px 30px rgba(0,0,0,.08);
+	border: 1px solid rgba(0,0,0,.06);
+	height: 100%;
+}
+
+	/* form controls */
+#contact-section .form-control {
+	border-radius: 12px;
+	border: 1px solid rgba(0,0,0,.10);
+	padding: 12px 14px;
+	height: auto;
+	box-shadow: none;
+}
+
+#contact-section textarea.form-control {
+	resize: vertical;
+	min-height: 190px; /* ayuda a empatar con el mapa */
+}
+
+	/* botón */
+#contact-section .btn-contact {
+	background: var(--green);
+	color: #fff;
+	border: 1px solid var(--green);
+	border-radius: 999px;
+	padding: 12px 26px;
+	font-weight: 700;
+	transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+
+#contact-section .btn-contact:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 14px 24px rgba(0,0,0,.14);
+	filter: brightness(1.05);
+	color: #fff;
+}
+
+	/* Map */
+#contact-section .map-wrap {
+	border-radius: 14px;
+	overflow: hidden;
+	border: 1px solid rgba(0,0,0,.08);
+	height: 360px; /* altura fija para que empate visual */
+}
+
+#contact-section .map-wrap iframe {
+	width: 100%;
+	height: 100%;
+	border: 0;
+	display: block;
+}
+
+	/* fila inferior: 3 mini-cards */
+#contact-section .contact-info-row {
+	margin-top: 18px;
+}
+
+#contact-section .mini-card {
+	background: #fff;
+	border-radius: 16px;
+	padding: 16px 18px;
+	box-shadow: 0 10px 24px rgba(0,0,0,.06);
+	border: 1px solid rgba(0,0,0,.06);
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	height: 100%;
+}
+
+#contact-section .mini-ico {
+	width: 42px;
+	height: 42px;
+	border-radius: 12px;
+	display: grid;
+	place-items: center;
+	background: rgba(1,165,78,.10);
+	color: var(--green);
+	font-size: 18px;
+	flex: 0 0 auto;
+}
+
+#contact-section .mini-title {
+	font-weight: 800;
+	color: #111;
+	line-height: 1.1;
+}
+
+#contact-section .mini-text {
+	color: #666;
+	margin-top: 2px;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+	#contact-section .contact-card {
+		margin-bottom: 18px;
+	}
+
+	#contact-section .map-wrap {
+		height: 320px;
+	}
+}
+
+@media (max-width: 767px) {
+	#contact-section {
+		padding: 70px 0;
+	}
+
+		#contact-section .contact-info-row .col-sm-4 {
+			margin-top: 12px;
+		}
+
+		#contact-section textarea.form-control {
+			min-height: 160px;
+		}
+}
+
+/* =========================
+   CONTACTO (1 card: form + mapa)
+   ========================= */
+
+#contact-section {
+	padding: 90px 0 80px;
+	background: #f6f6f6;
+}
+
+#contact-section .section-title {
+	padding-bottom: 30px;
+}
+
+/* Card grande */
+.contact-card {
+	background: #fff;
+	border-radius: 18px;
+	box-shadow: 0 18px 45px rgba(0,0,0,.08);
+	padding: 26px;
+	margin: 0 auto;
+}
+
+/* El row adentro de la card (alineado y mismo alto) */
+.contact-split {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.contact-col {
+	display: flex;
+	flex-direction: column;
+}
+
+/* Inputs */
+#contact-section .form-control {
+	border-radius: 12px;
+	border: 1px solid rgba(0,0,0,.10);
+	box-shadow: none;
+	height: 48px;
+}
+
+#contact-section textarea.form-control {
+	height: auto;
+	min-height: 220px;
+	resize: vertical;
+}
+
+/* Botón verde */
+.btn-contact {
+	background: var(--green);
+	border: 1px solid var(--green);
+	color: #fff;
+	padding: 12px 26px;
+	border-radius: 999px;
+	font-weight: 700;
+	transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+
+.btn-contact:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 14px 26px rgba(0,0,0,.14);
+	filter: brightness(0.98);
+	color: #fff;
+}
+
+/* Mapa */
+.map-wrap {
+	border-radius: 16px;
+	overflow: hidden;
+	border: 1px solid rgba(0,0,0,.06);
+	box-shadow: 0 12px 28px rgba(0,0,0,.08);
+	height: 100%;
+	min-height: 500px;
+}
+
+.map-iframe {
+	width: 100%;
+	height: 100%;
+	min-height: 360px;
+	border: 0;
+	display: block;
+}
+
+/* Mini cards (email/tel/ubicación) */
+.contact-info-row {
+	margin-top: 18px;
+}
+
+.info-card {
+	background: #fff;
+	border-radius: 14px;
+	box-shadow: 0 14px 34px rgba(0,0,0,.06);
+	padding: 14px 16px;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 12px;
+}
+
+.info-ico {
+	width: 44px;
+	height: 44px;
+	border-radius: 12px;
+	display: grid;
+	place-items: center;
+	background: rgba(1,165,78,.10);
+	color: var(--green);
+	font-size: 18px;
+}
+
+.info-txt strong {
+	display: block;
+	color: #111;
+}
+
+/* Responsive: en mobile se apila */
+@media (max-width: 991px) {
+	.contact-card {
+		padding: 18px;
+	}
+
+	.map-wrap, .map-iframe {
+		min-height: 280px;
+	}
+
+	#contact-section textarea.form-control {
+		min-height: 180px;
+	}
+}
+
+/* ===== CONTACT: misma altura formulario + mapa ===== */
+
+#contact-section .contact-card {
+	background: #fff;
+	border-radius: 18px;
+	box-shadow: 0 18px 45px rgba(0,0,0,.08);
+	padding: 26px;
+}
+
+	/* Row interno: ambos lados misma altura */
+#contact-section .contact-card .contact-row {
+	display: flex;
+	align-items: stretch; /* CLAVE */
+	gap: 22px;
+}
+
+	/* Columnas */
+#contact-section .contact-card .contact-col {
+	flex: 1 1 0;
+	min-width: 0;
+}
+
+/* Columna del mapa con altura mínima */
+#contact-section .contact-map {
+	height: 100%;
+	min-height: 420px; /* ajustá 380–520 según te guste */
+}
+
+/* Wrapper del iframe: ocupa toda la altura */
+#contact-section .map-embed {
+	height: 100%;
+	min-height: 420px; /* igual que arriba */
+	border-radius: 14px;
+	overflow: hidden;
+	border: 1px solid rgba(0,0,0,.08);
+}
+
+	/* Iframe: ocupa todo el wrapper */
+#contact-section .map-embed iframe {
+	width: 100%;
+	height: 100%;
+	border: 0;
+	display: block;
+}
+
+/* Responsive: en pantallas chicas apilar */
+@media (max-width: 991px) {
+	#contact-section .contact-card .contact-row {
+		flex-direction: column;
+	}
+
+	#contact-section .contact-map,
+	#contact-section .map-embed {
+		min-height: 320px;
+	}
+}
+
+.info-card {
+	transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.info-card:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 18px 40px rgba(0,0,0,.10);
+}
+
+.btn-contact:hover {
+	transform: translateY(-2px) scale(1.02);
+}
+
+/* ABOUT full width + fondo caldén a pantalla completa */
+#about-section {
+	position: relative;
+	overflow: hidden;
+	width: 100%;
+}
+
+	/* el caldén cubre TODO el ancho del viewport */
+#about-section::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: url("/img/calden.png") no-repeat center center;
+	background-size: cover; /* clave: cubre toda la sección */
+	background-position: center; /* centrado */
+	opacity: .18; /* ajustá a gusto */
+	pointer-events: none;
+	z-index: 0;
+}
+
+	/* el contenido queda arriba del fondo */
+#about-section > .container {
+	position: relative;
+	z-index: 1;
+}
+

@@ -1,0 +1,34 @@
+[33mcommit a20df0db1e7c1b2919d6da9a4c03b8ba6fdf3ce8[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Agustin <agus_1404@live.com>
+Date:   Thu Mar 5 15:07:53 2026 -0300
+
+    segundo commit proyecto de notebook}
+
+[1mdiff --git a/AgroSoluciones/wwwroot/img/portfolio/agrotec.jpg b/AgroSoluciones/wwwroot/img/portfolio/agrotec.jpg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..7143aaa[m
+Binary files /dev/null and b/AgroSoluciones/wwwroot/img/portfolio/agrotec.jpg differ
+[1mdiff --git a/AgroSoluciones/wwwroot/img/portfolio/bebedero.jpg b/AgroSoluciones/wwwroot/img/portfolio/bebedero.jpg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..7098b14[m
+Binary files /dev/null and b/AgroSoluciones/wwwroot/img/portfolio/bebedero.jpg differ
+[1mdiff --git a/AgroSoluciones/wwwroot/img/portfolio/comederos.jpeg b/AgroSoluciones/wwwroot/img/portfolio/comederos.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..1723a86[m
+Binary files /dev/null and b/AgroSoluciones/wwwroot/img/portfolio/comederos.jpeg differ
+[1mdiff --git a/AgroSoluciones/wwwroot/img/portfolio/sensores1.jpeg b/AgroSoluciones/wwwroot/img/portfolio/sensores1.jpeg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..f49c91b[m
+Binary files /dev/null and b/AgroSoluciones/wwwroot/img/portfolio/sensores1.jpeg differ
+[1mdiff --git a/AgroSoluciones/wwwroot/img/portfolio/trutest.jpg b/AgroSoluciones/wwwroot/img/portfolio/trutest.jpg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..8963032[m
+Binary files /dev/null and b/AgroSoluciones/wwwroot/img/portfolio/trutest.jpg differ
+[1mdiff --git a/AgroSoluciones/wwwroot/img/portfolio/vaca.png b/AgroSoluciones/wwwroot/img/portfolio/vaca.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..177d635[m
+Binary files /dev/null and b/AgroSoluciones/wwwroot/img/portfolio/vaca.png differ
+[1mdiff --git a/AgroSoluciones/wwwroot/img/portfolio/vaca1.jpg b/AgroSoluciones/wwwroot/img/portfolio/vaca1.jpg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..3be0d40[m
+Binary files /dev/null and b/AgroSoluciones/wwwroot/img/portfolio/vaca1.jpg differ

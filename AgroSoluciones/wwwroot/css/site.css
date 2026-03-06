@@ -1,0 +1,33 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+/* About: que no quede centrado en el medio */
+#about-section {
+    min-height: 100vh;
+    display: block; /* quita el flex */
+    padding: 90px 0 70px; /* sube el título */
+}
+
+    #about-section .section-title {
+        margin-top: 0;
+    }
